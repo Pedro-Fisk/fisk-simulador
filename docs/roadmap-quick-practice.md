@@ -6,7 +6,7 @@ mexe no código, as convenções e as armadilhas de escrita de questão estão n
 
 ## O catálogo hoje (22/08/2026)
 
-**2.109 questões em 10 bancos**, um por estágio (sem contar os três bancos de teens).
+**2.109 questões em 10 bancos**, um por estágio (sem contar os quatro bancos de teens).
 
 | Estágio | Blocos | Total |
 |---|---|---|
@@ -119,7 +119,11 @@ sem erro nenhum.
 ## Próximos passos
 
 - **Os teens ganharam banco em 15/08/2026** e foram para a régua da casa em
-  22/08 (ver abaixo). Quem segue sem Quick Practice é a trilha **kids**, e essa
+  22/08 (ver abaixo). O **Teens Connect 3** entrou em 10/12/2026 (120
+  questões, 38 tópicos), quando a tabela de conteúdos dele chegou; o
+  `teensconnect4` segue como degrau fantasma até o banco dele (2º semestre de
+  2027). ⚠️ O `Gabarito.js` do backend precisa ser regerado com o
+  `teensconnect3.json` antes de o card valer nota e Fisk Dólares. Quem segue sem Quick Practice é a trilha **kids**, e essa
   continua sendo a maior lacuna do catálogo.
 - **O piso de 15 questões por lição** já vale no espanhol. O inglês não foi
   medido com essa régua; vale conferir estágio por estágio.

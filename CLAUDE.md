@@ -55,9 +55,12 @@ estágio.
 
 ⚠️ **As trilhas teens TÊM Quick Practice desde 15/08/2026** (Teens Connect 1 e 2
 e Teens Elementary 2). Três lugares diziam o contrário até 22/08 — este arquivo,
-o comentário do `ESCADA_QP` e o roadmap. Quem continua sem banco é a trilha kids,
-mais os degraus fantasmas `teensconnect3`, `teensconnect4` e `teenselementary1`,
-que existem na escada só para posicionar o aluno e alcançar os anteriores.
+o comentário do `ESCADA_QP` e o roadmap. O **Teens Connect 3** ganhou banco em
+10/12/2026 (120 questões, da tabela de conteúdos do livro; mapa em
+`questions/teensconnect3-mapa.md`) e deixou de ser degrau fantasma. Quem continua
+sem banco é a trilha kids, mais os degraus fantasmas `teensconnect4` e
+`teenselementary1`, que existem na escada só para posicionar o aluno e alcançar
+os anteriores.
 
 ## In Focus — o último estágio
 
