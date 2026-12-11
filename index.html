@@ -195,6 +195,7 @@
     .tn-1      { --accent: #6D28D9; }
     .tn-2      { --accent: #5B21B6; }
     .tn-3      { --accent: #0891B2; }
+    .tn-4      { --accent: #4C1D95; }   /* Teens Connect 3: o roxo mais fundo, um degrau acima do Connect 2 */
 
     /* ── Student name field ── */
     .name-field-wrap {
@@ -1058,6 +1059,11 @@
             <h3>Teens Connect 2</h3>
             <p data-blurb="teensconnect2">Does/Doesn't, Genitive Case, Going To, Past Continuous</p>
           </div>
+          <div class="book-card tn-4" data-book="teensconnect3" onclick="selectBook(this)">
+            <div class="book-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 016.5 17H20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 7h6M9 11h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+            <h3>Teens Connect 3</h3>
+            <p data-blurb="teensconnect3">One/Ones, Simple Past, Had Better, More...Than</p>
+          </div>
           <div class="book-card tn-3" data-book="teenselementary2" onclick="selectBook(this)">
             <div class="book-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 016.5 17H20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 7h6M9 11h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
             <h3>Teens Elementary 2</h3>
@@ -1348,11 +1354,13 @@ const BOOKS = {
   // In Focus não tem prova formal (a avaliação é o simulado MET): só Practice + Custom
   infocus:      { name: 'In Focus',      file: 'questions/infocus.json',      soPractice: true },
   /* Teens (15/08/2026): o programa dos 12-14 anos entra no QP. O Teens
-     Connect 3 fica FORA até a tabela de conteúdos dele chegar; o aluno do
-     TC3 pratica os anteriores (ver o degrau fantasma na ESCADA_QP). O
-     Elementary 2 será descontinuado depois deste semestre — banco enxuto. */
+     Connect 3 ganhou banco em 10/12/2026, quando a tabela de conteúdos dele
+     chegou (ele substitui o Elementary 1 no 1º semestre de 2027). O Teens
+     Connect 4 segue como degrau fantasma na ESCADA_QP. O Elementary 2 será
+     descontinuado depois deste semestre: banco enxuto. */
   teensconnect1:    { name: 'Teens Connect 1',    file: 'questions/teensconnect1.json',    midtermLessons: 'Lessons 1 to 5', finalLessons: 'Lessons 6 to 10' },
   teensconnect2:    { name: 'Teens Connect 2',    file: 'questions/teensconnect2.json',    midtermLessons: 'Lessons 1 to 5', finalLessons: 'Lessons 6 to 10' },
+  teensconnect3:    { name: 'Teens Connect 3',    file: 'questions/teensconnect3.json',    midtermLessons: 'Lessons 1 to 5', finalLessons: 'Lessons 6 to 10' },
   teenselementary2: { name: 'Teens Elementary 2', file: 'questions/teenselementary2.json', midtermLessons: 'Lessons 1 to 6', finalLessons: 'Lessons 7 to 12' },
   /* PATHWAYS 3 — o PÓS, e o único banco que NÃO é de gramática (01/09/2026).
      O livro é o Pathways Listening & Speaking 3 da National Geographic, e ele
@@ -1416,9 +1424,9 @@ const CLOUD = {
 };
 // "Fluency 2" → "fluency2", "In Focus" → "infocus", "Inmediato 2" → "inmediato2"
 /* Também aceita um degrau FANTASMA da escada (livro sem banco, como o Teens
-   Connect 3): ele não abre card próprio, mas posiciona o aluno na trilha para
+   Connect 4): ele não abre card próprio, mas posiciona o aluno na trilha para
    os anteriores aparecerem. O card do livro escreve o estágio de vários
-   jeitos ("Connect 3", "Teens Connect 3"): a normalização tenta com e sem o
+   jeitos ("Connect 4", "Teens Connect 4"): a normalização tenta com e sem o
    prefixo "teens". */
 function bookKeyFromCard(nome) {
   const k = String(nome || '').toLowerCase().normalize('NFD')
@@ -1451,18 +1459,20 @@ function bookKeyFromCard(nome) {
    ⚠️ Até 15/08/2026 este comentário dizia que "kids e teens não têm Quick
    Practice", e isso deixou de ser verdade no mesmo dia em que as trilhas
    teens entraram aqui embaixo. Quem tem banco hoje: os sete de inglês, os
-   três Inmediato, os dois Teens Connect e o Teens Elementary 2. */
+   três Inmediato, os Teens Connect 1, 2 e 3 (o 3 desde 10/12/2026) e o
+   Teens Elementary 2. */
 const ESCADA_QP = {
   /* O Pathways 3 fecha a escada do inglês em 01/09/2026, e a posição dele é o
      que faz sentido do banco dele: quem está no PÓS alcança os sete anteriores
      para revisar, que é o uso do Quick Practice. */
   ingles:   ['essentials1', 'essentials2', 'transitions1', 'transitions2', 'fluency1', 'fluency2', 'infocus', 'pathways3'],
   espanhol: ['inmediato1', 'inmediato2', 'inmediato3'],
-  /* Trilhas do programa Teens (15/08/2026). O 'teensconnect3' é um degrau
-     FANTASMA: ainda não tem banco (a tabela de conteúdos não chegou), mas
-     precisa estar na escada para o aluno do TC3 alcançar o 1 e o 2 —
-     revisão é o uso do QP. O mesmo vale para o teensconnect4, de 2027.
-     Degrau sem entrada no BOOKS nunca vira card (o filtro abaixo corta). */
+  /* Trilhas do programa Teens (15/08/2026). O 'teensconnect4' é um degrau
+     FANTASMA: ainda não tem banco, mas precisa estar na escada para o aluno
+     do TC4 (2º semestre de 2027) alcançar o 1, o 2 e o 3, porque revisão é
+     o uso do QP. O 'teensconnect3' foi fantasma até 10/12/2026, quando
+     ganhou banco. Degrau sem entrada no BOOKS nunca vira card (o filtro
+     abaixo corta). */
   teens_connect:    ['teensconnect1', 'teensconnect2', 'teensconnect3', 'teensconnect4'],
   teens_elementary: ['teenselementary1', 'teenselementary2']
 };
@@ -1799,6 +1809,28 @@ const LESSON_MAP = {
     /* Lesson 9 */ 'There Was / There Were': 9, 'Places Around the City': 9, 'Giving Directions': 9,
     'Giving Suggestions & Showing Disappointment': 9,
     /* Lesson 10 */ 'Objective Pronouns': 10, 'Irregular Plural': 10, 'School Subjects': 10, 'Would Rather': 10,
+  },
+  /* Teens Connect 3 (10/12/2026): banco gerado da tabela de conteúdos do
+     livro (docs/tabelas-de-conteudo.md do portal). A tabela não traz nada na
+     Intro Lesson, então ela revisa o Connect 2, como a Intro do Connect 2
+     revisa o Connect 1. */
+  teensconnect3: {
+    /* Intro Lesson */ 'Review – Simple Present': 0, 'Review – Was / Were': 0,
+    /* Lesson 1 */ 'One / Ones': 1, 'Questions with Which': 1, 'Agreeing & Disagreeing': 1,
+    'Body Language & Emotions': 1,
+    /* Lesson 2 */ 'Like / Love / Can\'t Stand + -ing': 2, 'Could – Suggestions': 2,
+    'Suggestions & Group Decisions': 2, 'Weather': 2,
+    /* Lesson 3 */ 'Simple Past – Short Answers': 3, 'Good At / Bad At / Well': 3, 'Expressing Frequency': 3,
+    'Weekend Activities': 3,
+    /* Lesson 4 */ 'Simple Past – Regular Verbs': 4, 'Foods & Cooking': 4, 'Opinions About Food': 4,
+    /* Lesson 5 */ 'Simple Past – Irregular Verbs': 5, 'Numbers – Thousand / Million': 5, 'Expressing Doubts': 5,
+    'Natural Disasters': 5,
+    /* Lesson 6 */ 'Questions with How': 6, 'Positive & Negative Opinions': 6, 'Points of Interest': 6,
+    /* Lesson 7 */ 'Would': 7, 'Me Too / Me Neither': 7, 'Degrees of Opinion': 7, 'Movies': 7,
+    /* Lesson 8 */ 'Prepositions + -ing': 8, 'Personality Traits': 8,
+    /* Lesson 9 */ 'Had Better': 9, 'As + Adjective + As': 9, 'Instead Of': 9, 'Environment Protection': 9,
+    /* Lesson 10 */ 'More + Adjective + Than': 10, 'Too + Adjective': 10, 'Would / Wouldn\'t – Reasons': 10,
+    'Homes & Changes': 10,
   },
   teenselementary2: {
     /* Lesson 1 */ 'Would': 1,
@@ -2993,7 +3025,7 @@ function renderResults(score) {
      com aluno e lição (Pre-Checking, Explanation Video). O `?pratica=` do
      Speaking abre direto a prática daquela lição; a identidade vai no fragmento. */
   const FALA_ABREV = { essentials1: 'e1', essentials2: 'e2', transitions1: 't1', transitions2: 't2', fluency1: 'f1', fluency2: 'f2',
-    infocus: 'if', inmediato1: 'i1', inmediato2: 'i2', inmediato3: 'i3', teensconnect1: 'tc1', teensconnect2: 'tc2' };
+    infocus: 'if', inmediato1: 'i1', inmediato2: 'i2', inmediato3: 'i3', teensconnect1: 'tc1', teensconnect2: 'tc2', teensconnect3: 'tc3' };
   if (PORTAL_RAF && PORTAL_LICAO && /^\d+$/.test(PORTAL_LICAO) && FALA_ABREV[state.book]) {
     const es = bookLang(state.book) === 'es';
     const url = 'https://portalfisk.com.br/speaking/?book=' + encodeURIComponent(BOOKS[state.book].name) +

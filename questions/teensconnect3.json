@@ -1,0 +1,1577 @@
+{
+  "book": "teensconnect3",
+  "bookName": "Teens Connect 3",
+  "level": "teens",
+  "midterm": {
+    "label": "Prova do Meio do Livro",
+    "topics": "Intro + Lessons 1–5: One/Ones, Which, Like/Love/Can't Stand + -ing, Could, Simple Past (short answers, regular and irregular verbs), Good At/Well, Thousand/Million",
+    "questions": [
+      {
+        "id": "tc3m01",
+        "topic": "Review – Simple Present",
+        "question": "My brother _____ his homework after dinner every day.",
+        "options": [
+          "doing",
+          "is do",
+          "do",
+          "does"
+        ],
+        "correct": 3,
+        "explanation": "No simple present, com he, she e it o verbo ganha -s ou -es, e 'do' vira 'does'. 'My brother' é 'he'. Portanto, a resposta correta é 'My brother DOES his homework after dinner every day.'"
+      },
+      {
+        "id": "tc3m02",
+        "topic": "Review – Simple Present",
+        "question": "_____ your sister play the guitar? Yes, she does.",
+        "options": [
+          "Do",
+          "Is",
+          "Does",
+          "Did"
+        ],
+        "correct": 2,
+        "explanation": "Para perguntar no simple present com he, she e it, usamos 'Does' antes do sujeito. A resposta 'Yes, she does' confirma o tempo e a pessoa. Portanto, a resposta correta é 'DOES your sister play the guitar?'"
+      },
+      {
+        "id": "tc3m03",
+        "topic": "Review – Simple Present",
+        "question": "Lucas _____ to school by bus. He walks.",
+        "options": [
+          "isn't go",
+          "doesn't goes",
+          "don't go",
+          "doesn't go"
+        ],
+        "correct": 3,
+        "explanation": "Na negativa do simple present com he, she e it, usamos 'doesn't' + verbo na forma básica, sem -s. 'Lucas' é 'he'. Portanto, a resposta correta é 'Lucas DOESN'T GO to school by bus.'"
+      },
+      {
+        "id": "tc3m04",
+        "topic": "Review – Was / Were",
+        "question": "It _____ very cold yesterday, so we stayed home.",
+        "options": [
+          "were",
+          "did",
+          "was",
+          "is"
+        ],
+        "correct": 2,
+        "explanation": "Para falar do passado com o verbo 'be', usamos 'was' com I, he, she e it. 'Yesterday' mostra que é passado e o sujeito é 'it'. Portanto, a resposta correta é 'It WAS very cold yesterday.'"
+      },
+      {
+        "id": "tc3m05",
+        "topic": "Review – Was / Were",
+        "question": "Where _____ you and Leo last night? I called you twice!",
+        "options": [
+          "were",
+          "are",
+          "did",
+          "was"
+        ],
+        "correct": 0,
+        "explanation": "No passado, o verbo 'be' fica 'were' com you, we e they. 'You and Leo' são duas pessoas e 'last night' mostra que é passado. Portanto, a resposta correta é 'Where WERE you and Leo last night?'"
+      },
+      {
+        "id": "tc3m06",
+        "topic": "One / Ones",
+        "question": "I don't like these red sneakers. I prefer the white _____.",
+        "options": [
+          "one",
+          "it",
+          "them",
+          "ones"
+        ],
+        "correct": 3,
+        "explanation": "Usamos 'one' e 'ones' para não repetir uma palavra que já apareceu. 'Sneakers' está no plural, então usamos 'ones'. Portanto, a resposta correta é 'I prefer the white ONES.'"
+      },
+      {
+        "id": "tc3m07",
+        "topic": "One / Ones",
+        "question": "My phone is very old. I need a new _____.",
+        "options": [
+          "ones",
+          "one",
+          "it",
+          "them"
+        ],
+        "correct": 1,
+        "explanation": "Quando não queremos repetir um substantivo no singular, usamos 'one'. Aqui 'one' substitui 'phone'. 'It' não serve, porque o celular novo ainda não existe. Portanto, a resposta correta é 'I need a new ONE.'"
+      },
+      {
+        "id": "tc3m08",
+        "topic": "One / Ones",
+        "question": "Which T-shirt do you want, the blue one or the green _____?",
+        "options": [
+          "ones",
+          "one",
+          "it",
+          "other"
+        ],
+        "correct": 1,
+        "explanation": "'T-shirt' está no singular, então usamos 'one' para não repetir a palavra, do mesmo jeito que em 'the blue one'. Portanto, a resposta correta é 'the blue one or the green ONE?'"
+      },
+      {
+        "id": "tc3m09",
+        "topic": "One / Ones",
+        "question": "These cookies are good, but the chocolate _____ are my favorites.",
+        "options": [
+          "it",
+          "one",
+          "ones",
+          "its"
+        ],
+        "correct": 2,
+        "explanation": "'Cookies' está no plural, e o verbo 'are' confirma isso. Para não repetir um substantivo no plural, usamos 'ones'. Portanto, a resposta correta é 'the chocolate ONES are my favorites.'"
+      },
+      {
+        "id": "tc3m10",
+        "topic": "Questions with Which",
+        "question": "_____ backpack is yours, the black one or the gray one?",
+        "options": [
+          "Which",
+          "Where",
+          "How",
+          "Who"
+        ],
+        "correct": 0,
+        "explanation": "Quando há opções para escolher, usamos 'which' (qual). Aqui a pessoa escolhe entre a mochila preta e a cinza. Portanto, a resposta correta é 'WHICH backpack is yours?'"
+      },
+      {
+        "id": "tc3m11",
+        "topic": "Questions with Which",
+        "question": "Choose the correct question:",
+        "options": [
+          "Which movie prefer you?",
+          "Which movie you prefer?",
+          "Which movie do you prefer?",
+          "Which movie does you prefer?"
+        ],
+        "correct": 2,
+        "explanation": "Na pergunta com 'which' no simple present, a ordem é: Which + substantivo + do/does + sujeito + verbo. Com 'you' usamos 'do'. Portanto, a resposta correta é 'Which movie DO YOU prefer?'"
+      },
+      {
+        "id": "tc3m12",
+        "topic": "Questions with Which",
+        "question": "A: _____ one do you want, the pizza or the hot dog? B: The pizza, please.",
+        "options": [
+          "Which",
+          "Whose",
+          "When",
+          "Who"
+        ],
+        "correct": 0,
+        "explanation": "'Which one' pergunta qual opção a pessoa escolhe entre as que foram dadas: a pizza ou o cachorro-quente. Portanto, a resposta correta é 'WHICH one do you want?'"
+      },
+      {
+        "id": "tc3m13",
+        "topic": "Agreeing & Disagreeing",
+        "question": "A: I think video games are good for your brain. B: I _____. They help you think fast.",
+        "options": [
+          "agree",
+          "am agree",
+          "agreeing",
+          "am agreed"
+        ],
+        "correct": 0,
+        "explanation": "Em inglês, 'agree' é um verbo comum: dizemos 'I agree', sem o verbo 'be'. 'I am agree' é uma tradução errada de 'eu estou de acordo'. Portanto, a resposta correta é 'I AGREE.'"
+      },
+      {
+        "id": "tc3m14",
+        "topic": "Agreeing & Disagreeing",
+        "question": "A: Math is the most boring subject! B disagrees and gives a reason. Which answer is correct?",
+        "options": [
+          "I don't agree, so I love solving problems.",
+          "I disagree, but I love solving problems.",
+          "I'm not agree, because I love solving problems.",
+          "I don't agree, because I love solving problems."
+        ],
+        "correct": 3,
+        "explanation": "Para discordar e dar um motivo, usamos 'I don't agree' (ou 'I disagree') + 'because'. 'So' e 'but' não apresentam o motivo, e 'I'm not agree' não existe. Portanto, a resposta correta é 'I don't agree, BECAUSE I love solving problems.'"
+      },
+      {
+        "id": "tc3m15",
+        "topic": "Body Language & Emotions",
+        "question": "When you don't know the answer, you often _____ your shoulders.",
+        "options": [
+          "clap",
+          "nod",
+          "shrug",
+          "wave"
+        ],
+        "correct": 2,
+        "explanation": "'Shrug your shoulders' é levantar os ombros, o gesto de quem não sabe. 'Nod' é balançar a cabeça para dizer sim, 'wave' é acenar e 'clap' é bater palmas. Portanto, a resposta correta é 'you SHRUG your shoulders.'"
+      },
+      {
+        "id": "tc3m16",
+        "topic": "Body Language & Emotions",
+        "question": "Tom is smiling and jumping. He just won the game. He feels _____.",
+        "options": [
+          "bored",
+          "angry",
+          "scared",
+          "excited"
+        ],
+        "correct": 3,
+        "explanation": "Quem sorri e pula depois de ganhar um jogo está animado. 'Excited' é animado, 'bored' é entediado, 'scared' é com medo e 'angry' é com raiva. Portanto, a resposta correta é 'He feels EXCITED.'"
+      },
+      {
+        "id": "tc3m17",
+        "topic": "Like / Love / Can't Stand + -ing",
+        "question": "My sister loves _____ in the rain.",
+        "options": [
+          "walked",
+          "walking",
+          "walks",
+          "walk"
+        ],
+        "correct": 1,
+        "explanation": "Depois de 'love', 'like' e 'can't stand', o verbo que vem em seguida fica com -ing. Portanto, a resposta correta é 'My sister loves WALKING in the rain.'"
+      },
+      {
+        "id": "tc3m18",
+        "topic": "Like / Love / Can't Stand + -ing",
+        "question": "I can't stand _____ for the bus when it's cold.",
+        "options": [
+          "wait",
+          "waited",
+          "waiting",
+          "waits"
+        ],
+        "correct": 2,
+        "explanation": "'Can't stand' quer dizer 'não suportar', e o verbo depois dele fica com -ing. Portanto, a resposta correta é 'I can't stand WAITING for the bus.'"
+      },
+      {
+        "id": "tc3m19",
+        "topic": "Like / Love / Can't Stand + -ing",
+        "question": "Do you like _____ snowmen in winter?",
+        "options": [
+          "maked",
+          "make",
+          "makes",
+          "making"
+        ],
+        "correct": 3,
+        "explanation": "Depois de 'like', usamos o verbo com -ing. 'Make' perde o 'e' antes do -ing: 'making'. Portanto, a resposta correta é 'Do you like MAKING snowmen in winter?'"
+      },
+      {
+        "id": "tc3m20",
+        "topic": "Like / Love / Can't Stand + -ing",
+        "question": "Choose the correct sentence:",
+        "options": [
+          "She can't stand cleans her room.",
+          "She can't stand clean her room.",
+          "She can't stands cleaning her room.",
+          "She can't stand cleaning her room."
+        ],
+        "correct": 3,
+        "explanation": "Com 'can't stand', o 'stand' não muda com 'she', porque vem depois de 'can't', e o verbo seguinte fica com -ing. Portanto, a resposta correta é 'She can't stand CLEANING her room.'"
+      },
+      {
+        "id": "tc3m21",
+        "topic": "Could – Suggestions",
+        "question": "It's a sunny day. We _____ go to the beach!",
+        "options": [
+          "coulds",
+          "can to",
+          "could",
+          "could to"
+        ],
+        "correct": 2,
+        "explanation": "Para dar uma sugestão, usamos 'could' + verbo na forma básica, sem 'to'. 'Could' também não ganha -s. Portanto, a resposta correta é 'We COULD go to the beach!'"
+      },
+      {
+        "id": "tc3m22",
+        "topic": "Could – Suggestions",
+        "question": "A: I'm bored. B: We could _____ a movie at home.",
+        "options": [
+          "watch",
+          "watching",
+          "to watch",
+          "watches"
+        ],
+        "correct": 0,
+        "explanation": "Depois de 'could', o verbo fica na forma básica: sem 'to', sem -ing e sem -s. Portanto, a resposta correta é 'We could WATCH a movie at home.'"
+      },
+      {
+        "id": "tc3m23",
+        "topic": "Could – Suggestions",
+        "question": "A: It's raining. What can we do? B: _____ play board games.",
+        "options": [
+          "We coulds",
+          "Could we to",
+          "We could to",
+          "We could"
+        ],
+        "correct": 3,
+        "explanation": "A sugestão é feita com sujeito + 'could' + verbo na forma básica. Portanto, a resposta correta é 'WE COULD play board games.'"
+      },
+      {
+        "id": "tc3m24",
+        "topic": "Suggestions & Group Decisions",
+        "question": "A: Let's go to the park. B: _____ It's going to rain.",
+        "options": [
+          "That's a great idea. Let's go!",
+          "Sure, I'd love to go there.",
+          "I don't think that's a good idea.",
+          "OK, that sounds really fun."
+        ],
+        "correct": 2,
+        "explanation": "B diz que vai chover, então ele não gosta da sugestão. Para recusar com educação, dizemos 'I don't think that's a good idea.' As outras respostas aceitam a ideia. Portanto, a resposta correta é 'I don't think that's a good idea.'"
+      },
+      {
+        "id": "tc3m25",
+        "topic": "Suggestions & Group Decisions",
+        "question": "Your group needs to make a decision. Which question asks everyone for their opinion?",
+        "options": [
+          "Why do you all think?",
+          "How are you all today?",
+          "Where are you all going?",
+          "What do you all think?"
+        ],
+        "correct": 3,
+        "explanation": "Para saber a opinião do grupo antes de decidir, perguntamos 'What do you all think?' (o que vocês acham?). Portanto, a resposta correta é 'What do you all think?'"
+      },
+      {
+        "id": "tc3m26",
+        "topic": "Weather",
+        "question": "Take your umbrella. It's very _____ today.",
+        "options": [
+          "rainy",
+          "dry",
+          "sunny",
+          "hot"
+        ],
+        "correct": 0,
+        "explanation": "Levamos guarda-chuva quando está chovendo. 'Rainy' é chuvoso. Portanto, a resposta correta é 'It's very RAINY today.'"
+      },
+      {
+        "id": "tc3m27",
+        "topic": "Weather",
+        "question": "It's 2°C and there is ice on the cars. It's really _____.",
+        "options": [
+          "warm",
+          "hot",
+          "cold",
+          "boiling"
+        ],
+        "correct": 2,
+        "explanation": "Com 2 graus e gelo nos carros, está muito frio. 'Cold' é frio; 'hot', 'warm' e 'boiling' falam de calor. Portanto, a resposta correta é 'It's really COLD.'"
+      },
+      {
+        "id": "tc3m28",
+        "topic": "Simple Past – Short Answers",
+        "question": "A: Did you go to the party on Saturday? B: Yes, I _____.",
+        "options": [
+          "does",
+          "do",
+          "did",
+          "was"
+        ],
+        "correct": 2,
+        "explanation": "Quando a pergunta começa com 'Did', a resposta curta também usa 'did': 'Yes, I did' ou 'No, I didn't'. Portanto, a resposta correta é 'Yes, I DID.'"
+      },
+      {
+        "id": "tc3m29",
+        "topic": "Simple Past – Short Answers",
+        "question": "A: Did your parents watch the game? B: No, they _____.",
+        "options": [
+          "don't",
+          "weren't",
+          "doesn't",
+          "didn't"
+        ],
+        "correct": 3,
+        "explanation": "A pergunta está no passado com 'Did', então a resposta curta negativa é 'didn't', para todas as pessoas. Portanto, a resposta correta é 'No, they DIDN'T.'"
+      },
+      {
+        "id": "tc3m30",
+        "topic": "Simple Past – Short Answers",
+        "question": "A: Did Julia call you yesterday? B: _____",
+        "options": [
+          "Yes, she does.",
+          "Yes, she is.",
+          "Yes, she did.",
+          "Yes, she was."
+        ],
+        "correct": 2,
+        "explanation": "Pergunta com 'Did' tem resposta curta com 'did'. 'Yesterday' mostra que é passado, então 'does' e 'is' não servem. Portanto, a resposta correta é 'Yes, she DID.'"
+      },
+      {
+        "id": "tc3m31",
+        "topic": "Simple Past – Short Answers",
+        "question": "A: Were you at home last night? B: No, I _____.",
+        "options": [
+          "don't",
+          "wasn't",
+          "didn't",
+          "weren't"
+        ],
+        "correct": 1,
+        "explanation": "Aqui a pergunta começa com 'Were', o verbo 'be' no passado, e não com 'Did'. A resposta curta repete o 'be': com 'I', usamos 'wasn't'. Portanto, a resposta correta é 'No, I WASN'T.'"
+      },
+      {
+        "id": "tc3m32",
+        "topic": "Good At / Bad At / Well",
+        "question": "My cousin is really good _____ drawing.",
+        "options": [
+          "at",
+          "in",
+          "for",
+          "on"
+        ],
+        "correct": 0,
+        "explanation": "Para dizer que alguém é bom em alguma coisa, usamos 'good at'. Portanto, a resposta correta é 'My cousin is really good AT drawing.'"
+      },
+      {
+        "id": "tc3m33",
+        "topic": "Good At / Bad At / Well",
+        "question": "Ana plays the piano very _____.",
+        "options": [
+          "nice",
+          "well",
+          "goodly",
+          "good"
+        ],
+        "correct": 1,
+        "explanation": "Para dizer como alguém faz uma ação, usamos 'well' (bem) depois do verbo. 'Good' acompanha substantivos ou vem depois de 'be'. Portanto, a resposta correta é 'Ana plays the piano very WELL.'"
+      },
+      {
+        "id": "tc3m34",
+        "topic": "Good At / Bad At / Well",
+        "question": "I'm bad at _____. I always lose the ball.",
+        "options": [
+          "plays soccer",
+          "playing soccer",
+          "play soccer",
+          "to play soccer"
+        ],
+        "correct": 1,
+        "explanation": "Depois de 'good at' e 'bad at', o verbo fica com -ing. Portanto, a resposta correta é 'I'm bad at PLAYING soccer.'"
+      },
+      {
+        "id": "tc3m35",
+        "topic": "Good At / Bad At / Well",
+        "question": "Choose the correct sentence:",
+        "options": [
+          "He's good at swim.",
+          "He's good in swimming.",
+          "He's well at swimming.",
+          "He's good at swimming."
+        ],
+        "correct": 3,
+        "explanation": "A expressão é 'good at' + verbo com -ing. 'Good in' não é usado aqui, e 'well' vem depois de um verbo de ação, não depois de 'be'. Portanto, a resposta correta é 'He's good AT SWIMMING.'"
+      },
+      {
+        "id": "tc3m36",
+        "topic": "Expressing Frequency",
+        "question": "I have English classes on Tuesdays and Thursdays, so I have English _____ a week.",
+        "options": [
+          "once",
+          "three times",
+          "twice",
+          "two"
+        ],
+        "correct": 2,
+        "explanation": "Terça e quinta são dois dias por semana. Para dizer 'duas vezes', usamos 'twice'. 'Once' é uma vez e 'two' sozinho não indica frequência. Portanto, a resposta correta é 'I have English TWICE a week.'"
+      },
+      {
+        "id": "tc3m37",
+        "topic": "Expressing Frequency",
+        "question": "We visit my grandma _____ Sunday. We never miss one!",
+        "options": [
+          "every",
+          "all",
+          "always",
+          "many"
+        ],
+        "correct": 0,
+        "explanation": "Para dizer que algo acontece todo domingo, usamos 'every' + o dia no singular: 'every Sunday'. Portanto, a resposta correta é 'We visit my grandma EVERY Sunday.'"
+      },
+      {
+        "id": "tc3m38",
+        "topic": "Weekend Activities",
+        "question": "On weekends, I usually _____ camping with my family.",
+        "options": [
+          "make",
+          "go",
+          "play",
+          "do"
+        ],
+        "correct": 1,
+        "explanation": "Com atividades terminadas em -ing, como 'camping', 'swimming' e 'shopping', usamos o verbo 'go'. Portanto, a resposta correta é 'I usually GO camping with my family.'"
+      },
+      {
+        "id": "tc3m39",
+        "topic": "Simple Past – Regular Verbs",
+        "question": "Last night, my mom _____ a delicious pasta.",
+        "options": [
+          "cooks",
+          "cook",
+          "cooking",
+          "cooked"
+        ],
+        "correct": 3,
+        "explanation": "'Last night' mostra que a ação terminou no passado. Nos verbos regulares, o simple past é formado com -ed: 'cook' vira 'cooked'. Portanto, a resposta correta é 'my mom COOKED a delicious pasta.'"
+      },
+      {
+        "id": "tc3m40",
+        "topic": "Simple Past – Regular Verbs",
+        "question": "We _____ for the test all weekend.",
+        "options": [
+          "studies",
+          "studyed",
+          "studied",
+          "studed"
+        ],
+        "correct": 2,
+        "explanation": "Quando o verbo termina em consoante + y, trocamos o 'y' por 'i' e acrescentamos -ed: 'study' vira 'studied'. Portanto, a resposta correta é 'We STUDIED for the test all weekend.'"
+      },
+      {
+        "id": "tc3m41",
+        "topic": "Simple Past – Regular Verbs",
+        "question": "Yesterday, the bus _____ right in front of the restaurant.",
+        "options": [
+          "stops",
+          "stoped",
+          "stoping",
+          "stopped"
+        ],
+        "correct": 3,
+        "explanation": "Em verbos curtos que terminam em consoante + vogal + consoante, dobramos a última letra antes do -ed: 'stop' vira 'stopped'. Portanto, a resposta correta é 'the bus STOPPED right in front of the restaurant.'"
+      },
+      {
+        "id": "tc3m42",
+        "topic": "Simple Past – Regular Verbs",
+        "question": "I _____ the soup. It was too salty.",
+        "options": [
+          "didn't like",
+          "not liked",
+          "don't liked",
+          "didn't liked"
+        ],
+        "correct": 0,
+        "explanation": "Na negativa do simple past usamos 'didn't' + verbo na forma básica, sem -ed, porque o 'didn't' já mostra o passado. Portanto, a resposta correta é 'I DIDN'T LIKE the soup.'"
+      },
+      {
+        "id": "tc3m43",
+        "topic": "Simple Past – Regular Verbs",
+        "question": "_____ you help your dad in the kitchen yesterday?",
+        "options": [
+          "Did",
+          "Do",
+          "Does",
+          "Were"
+        ],
+        "correct": 0,
+        "explanation": "Para fazer perguntas no simple past usamos 'Did' + sujeito + verbo na forma básica. 'Yesterday' mostra o passado, e 'Were' não combina com o verbo 'help'. Portanto, a resposta correta é 'DID you help your dad in the kitchen?'"
+      },
+      {
+        "id": "tc3m44",
+        "topic": "Simple Past – Regular Verbs",
+        "question": "They _____ the cake with chocolate and strawberries yesterday.",
+        "options": [
+          "decorate",
+          "decorated",
+          "decorates",
+          "decorateed"
+        ],
+        "correct": 1,
+        "explanation": "Quando o verbo já termina em 'e', acrescentamos só -d no simple past: 'decorate' vira 'decorated'. Portanto, a resposta correta é 'They DECORATED the cake.'"
+      },
+      {
+        "id": "tc3m45",
+        "topic": "Foods & Cooking",
+        "question": "_____ the onions into small pieces with a knife.",
+        "options": [
+          "Pour",
+          "Chop",
+          "Bake",
+          "Boil"
+        ],
+        "correct": 1,
+        "explanation": "Cortar em pedaços pequenos com a faca é 'chop'. 'Boil' é ferver, 'bake' é assar no forno e 'pour' é despejar. Portanto, a resposta correta é 'CHOP the onions into small pieces.'"
+      },
+      {
+        "id": "tc3m46",
+        "topic": "Foods & Cooking",
+        "question": "_____ the cake in the oven for 40 minutes.",
+        "options": [
+          "Fry",
+          "Boil",
+          "Chop",
+          "Bake"
+        ],
+        "correct": 3,
+        "explanation": "Assar no forno é 'bake'. 'Fry' é fritar, 'chop' é picar e 'boil' é ferver. Portanto, a resposta correta é 'BAKE the cake in the oven.'"
+      },
+      {
+        "id": "tc3m47",
+        "topic": "Foods & Cooking",
+        "question": "_____ the eggs in hot water for ten minutes.",
+        "options": [
+          "Boil",
+          "Bake",
+          "Chop",
+          "Grill"
+        ],
+        "correct": 0,
+        "explanation": "Cozinhar na água quente é 'boil' (ferver). 'Bake' é assar, 'chop' é picar e 'grill' é grelhar. Portanto, a resposta correta é 'BOIL the eggs in hot water.'"
+      },
+      {
+        "id": "tc3m48",
+        "topic": "Opinions About Food",
+        "question": "A: How does the soup taste? B: It tastes _____! Can I have more?",
+        "options": [
+          "awful",
+          "delicious",
+          "disgusting",
+          "deliciously"
+        ],
+        "correct": 1,
+        "explanation": "B quer mais sopa, então a opinião é positiva. Depois de 'taste' usamos um adjetivo, como 'delicious', e não um advérbio terminado em -ly. Portanto, a resposta correta é 'It tastes DELICIOUS!'"
+      },
+      {
+        "id": "tc3m49",
+        "topic": "Opinions About Food",
+        "question": "A: What do you think of the pizza? B: _____",
+        "options": [
+          "I think it too salty.",
+          "I think it's too salty.",
+          "I'm think it's too salty.",
+          "I think it's too saltily."
+        ],
+        "correct": 1,
+        "explanation": "Para dar opinião usamos 'I think' + frase completa, com sujeito e verbo: 'it's too salty'. 'I'm think' não existe. Portanto, a resposta correta é 'I THINK IT'S too salty.'"
+      },
+      {
+        "id": "tc3m50",
+        "topic": "Simple Past – Irregular Verbs",
+        "question": "Yesterday, we _____ to the beach.",
+        "options": [
+          "goed",
+          "went",
+          "go",
+          "wented"
+        ],
+        "correct": 1,
+        "explanation": "'Go' é irregular: o passado é 'went', e não 'goed'. Portanto, a resposta correta é 'Yesterday, we WENT to the beach.'"
+      },
+      {
+        "id": "tc3m51",
+        "topic": "Simple Past – Irregular Verbs",
+        "question": "A big storm _____ the town last night.",
+        "options": [
+          "hit",
+          "hitted",
+          "hits",
+          "hat"
+        ],
+        "correct": 0,
+        "explanation": "'Hit' é irregular e não muda no passado: hit, hit. 'Last night' mostra que é passado. Portanto, a resposta correta é 'A big storm HIT the town last night.'"
+      },
+      {
+        "id": "tc3m52",
+        "topic": "Simple Past – Irregular Verbs",
+        "question": "I _____ a strange light in the sky last night.",
+        "options": [
+          "saw",
+          "sawed",
+          "see",
+          "seed"
+        ],
+        "correct": 0,
+        "explanation": "'See' é irregular: o passado é 'saw'. Portanto, a resposta correta é 'I SAW a strange light in the sky last night.'"
+      },
+      {
+        "id": "tc3m53",
+        "topic": "Simple Past – Irregular Verbs",
+        "question": "She _____ breakfast at 7 o'clock this morning.",
+        "options": [
+          "haved",
+          "had",
+          "has",
+          "hads"
+        ],
+        "correct": 1,
+        "explanation": "'Have' é irregular: o passado é 'had', igual para todas as pessoas. As 7 da manhã de hoje já passaram, então a frase está no passado. Portanto, a resposta correta é 'She HAD breakfast at 7 o'clock.'"
+      },
+      {
+        "id": "tc3m54",
+        "topic": "Simple Past – Irregular Verbs",
+        "question": "We _____ any photos of the volcano. We forgot the camera.",
+        "options": [
+          "didn't take",
+          "don't took",
+          "not took",
+          "didn't took"
+        ],
+        "correct": 0,
+        "explanation": "Na negativa do simple past usamos 'didn't' + verbo na forma básica, também com os verbos irregulares: 'didn't take', e não 'didn't took'. Portanto, a resposta correta é 'We DIDN'T TAKE any photos.'"
+      },
+      {
+        "id": "tc3m55",
+        "topic": "Simple Past – Irregular Verbs",
+        "question": "A: What did the people do? B: They _____ the city before the hurricane.",
+        "options": [
+          "lefted",
+          "leave",
+          "left",
+          "leaved"
+        ],
+        "correct": 2,
+        "explanation": "'Leave' é irregular: o passado é 'left'. A pergunta 'What did the people do?' pede uma resposta no passado. Portanto, a resposta correta é 'They LEFT the city before the hurricane.'"
+      },
+      {
+        "id": "tc3m56",
+        "topic": "Numbers – Thousand / Million",
+        "question": "About 12 _____ people live in São Paulo.",
+        "options": [
+          "millions",
+          "million",
+          "million of",
+          "millions of"
+        ],
+        "correct": 1,
+        "explanation": "Depois de um número, 'million' e 'thousand' não ganham -s nem 'of': 'twelve million people'. Portanto, a resposta correta é 'About 12 MILLION people live in São Paulo.'"
+      },
+      {
+        "id": "tc3m57",
+        "topic": "Numbers – Thousand / Million",
+        "question": "The volcano is about three _____ meters high.",
+        "options": [
+          "thousands of",
+          "thousands",
+          "thousand",
+          "thousand of"
+        ],
+        "correct": 2,
+        "explanation": "Com um número antes, 'thousand' fica no singular e sem 'of': 'three thousand meters'. Portanto, a resposta correta é 'about three THOUSAND meters high.'"
+      },
+      {
+        "id": "tc3m58",
+        "topic": "Expressing Doubts",
+        "question": "A: Is the hurricane coming to our city? B: I'm not _____. Let's check the news.",
+        "options": [
+          "certainly",
+          "sured",
+          "doubt",
+          "sure"
+        ],
+        "correct": 3,
+        "explanation": "Para mostrar dúvida, dizemos 'I'm not sure' (não tenho certeza). Portanto, a resposta correta é 'I'm not SURE.'"
+      },
+      {
+        "id": "tc3m59",
+        "topic": "Natural Disasters",
+        "question": "The river got too full and water covered the streets. It was a _____.",
+        "options": [
+          "drought",
+          "flood",
+          "earthquake",
+          "tornado"
+        ],
+        "correct": 1,
+        "explanation": "Quando o rio enche demais e a água cobre as ruas, é uma enchente: 'flood'. 'Drought' é seca, 'earthquake' é terremoto e 'tornado' é um vento muito forte. Portanto, a resposta correta é 'It was a FLOOD.'"
+      },
+      {
+        "id": "tc3m60",
+        "topic": "Natural Disasters",
+        "question": "There was a strong _____ last night. The ground shook and some buildings fell down.",
+        "options": [
+          "earthquake",
+          "hurricane",
+          "drought",
+          "flood"
+        ],
+        "correct": 0,
+        "explanation": "Quando o chão treme e prédios caem, é um terremoto: 'earthquake'. Portanto, a resposta correta é 'There was a strong EARTHQUAKE last night.'"
+      }
+    ]
+  },
+  "final": {
+    "label": "Prova do Final do Livro",
+    "topics": "Lessons 6–10: Questions with How, Would, Me Too/Me Neither, Prepositions + -ing, Had Better, As...As, Instead Of, More + Adjective + Than, Too + Adjective",
+    "questions": [
+      {
+        "id": "tc3f01",
+        "topic": "Questions with How",
+        "question": "_____ is the Eiffel Tower? It's about 330 meters tall.",
+        "options": [
+          "How tall",
+          "How far",
+          "How old",
+          "How long"
+        ],
+        "correct": 0,
+        "explanation": "Para perguntar a altura de um prédio, torre ou pessoa, usamos 'How tall'. A resposta 'meters tall' confirma. Portanto, a resposta correta é 'HOW TALL is the Eiffel Tower?'"
+      },
+      {
+        "id": "tc3f02",
+        "topic": "Questions with How",
+        "question": "_____ is the Amazon River? It's about 6,400 kilometers long.",
+        "options": [
+          "How old",
+          "How tall",
+          "How long",
+          "How deep"
+        ],
+        "correct": 2,
+        "explanation": "Para perguntar o comprimento de um rio, de uma ponte ou de uma estrada, usamos 'How long'. A resposta 'kilometers long' confirma. Portanto, a resposta correta é 'HOW LONG is the Amazon River?'"
+      },
+      {
+        "id": "tc3f03",
+        "topic": "Questions with How",
+        "question": "_____ is the Christ the Redeemer statue? It's more than 90 years old.",
+        "options": [
+          "How tall",
+          "How long",
+          "How old",
+          "How big"
+        ],
+        "correct": 2,
+        "explanation": "Para perguntar a idade de uma pessoa ou de um lugar, usamos 'How old'. A resposta '90 years old' confirma. Portanto, a resposta correta é 'HOW OLD is the Christ the Redeemer statue?'"
+      },
+      {
+        "id": "tc3f04",
+        "topic": "Questions with How",
+        "question": "_____ is the beach from your hotel? About two kilometers.",
+        "options": [
+          "How deep",
+          "How far",
+          "How tall",
+          "How long"
+        ],
+        "correct": 1,
+        "explanation": "Para perguntar a distância de um lugar até outro, usamos 'How far'. A palavra 'from' e a resposta 'two kilometers' mostram que se trata de distância. Portanto, a resposta correta é 'HOW FAR is the beach from your hotel?'"
+      },
+      {
+        "id": "tc3f05",
+        "topic": "Questions with How",
+        "question": "_____ is the lake? About 20 meters deep, so be careful!",
+        "options": [
+          "How deep",
+          "How tall",
+          "How far",
+          "How old"
+        ],
+        "correct": 0,
+        "explanation": "Para perguntar a profundidade da água, usamos 'How deep'. A resposta 'meters deep' confirma. Portanto, a resposta correta é 'HOW DEEP is the lake?'"
+      },
+      {
+        "id": "tc3f06",
+        "topic": "Questions with How",
+        "question": "_____ do you visit the museum? Once a year.",
+        "options": [
+          "How far",
+          "How long",
+          "How often",
+          "How much"
+        ],
+        "correct": 2,
+        "explanation": "Para perguntar com que frequência algo acontece, usamos 'How often'. A resposta 'Once a year' é uma frequência. Portanto, a resposta correta é 'HOW OFTEN do you visit the museum?'"
+      },
+      {
+        "id": "tc3f07",
+        "topic": "Questions with How",
+        "question": "_____ does a ticket to the tower cost? Twenty dollars.",
+        "options": [
+          "How often",
+          "How many",
+          "How long",
+          "How much"
+        ],
+        "correct": 3,
+        "explanation": "Para perguntar o preço, usamos 'How much' com o verbo 'cost'. Portanto, a resposta correta é 'HOW MUCH does a ticket to the tower cost?'"
+      },
+      {
+        "id": "tc3f08",
+        "topic": "Positive & Negative Opinions",
+        "question": "The view from the top was _____! I took a hundred photos.",
+        "options": [
+          "amazing",
+          "awful",
+          "terrible",
+          "boring"
+        ],
+        "correct": 0,
+        "explanation": "Quem tira cem fotos gostou muito da vista, então a opinião é positiva. 'Amazing' é incrível; 'boring', 'awful' e 'terrible' são negativos. Portanto, a resposta correta é 'The view from the top was AMAZING!'"
+      },
+      {
+        "id": "tc3f09",
+        "topic": "Positive & Negative Opinions",
+        "question": "I didn't like the museum. It was really _____.",
+        "options": [
+          "awesome",
+          "boring",
+          "fantastic",
+          "incredible"
+        ],
+        "correct": 1,
+        "explanation": "A pessoa não gostou do museu, então a opinião é negativa. 'Boring' é chato; as outras palavras são positivas. Portanto, a resposta correta é 'It was really BORING.'"
+      },
+      {
+        "id": "tc3f10",
+        "topic": "Points of Interest",
+        "question": "Iguazu Falls is a group of huge _____ between Brazil and Argentina.",
+        "options": [
+          "statues",
+          "waterfalls",
+          "towers",
+          "bridges"
+        ],
+        "correct": 1,
+        "explanation": "'Falls' no nome já indica quedas d'água. 'Waterfall' é cachoeira, um ponto turístico natural. Portanto, a resposta correta é 'a group of huge WATERFALLS.'"
+      },
+      {
+        "id": "tc3f11",
+        "topic": "Points of Interest",
+        "question": "Which of these places is natural, not made by people?",
+        "options": [
+          "a museum",
+          "a tower",
+          "a bridge",
+          "a cave"
+        ],
+        "correct": 3,
+        "explanation": "Uma caverna ('cave') é feita pela natureza. Ponte, torre e museu são construídos por pessoas. Portanto, a resposta correta é 'a CAVE.'"
+      },
+      {
+        "id": "tc3f12",
+        "topic": "Points of Interest",
+        "question": "The Golden Gate in San Francisco is a famous red _____ over the water.",
+        "options": [
+          "mountain",
+          "bridge",
+          "cave",
+          "canyon"
+        ],
+        "correct": 1,
+        "explanation": "Uma construção que passa por cima da água é uma ponte: 'bridge'. Portanto, a resposta correta é 'a famous red BRIDGE over the water.'"
+      },
+      {
+        "id": "tc3f13",
+        "topic": "Would",
+        "question": "_____ you like some popcorn during the movie?",
+        "options": [
+          "Would",
+          "Do",
+          "Will",
+          "Are"
+        ],
+        "correct": 0,
+        "explanation": "Para oferecer alguma coisa com educação, usamos 'Would you like...?' (você gostaria...?). Portanto, a resposta correta é 'WOULD you like some popcorn?'"
+      },
+      {
+        "id": "tc3f14",
+        "topic": "Would",
+        "question": "I _____ like to watch the new superhero movie this weekend.",
+        "options": [
+          "will",
+          "was",
+          "would",
+          "am"
+        ],
+        "correct": 2,
+        "explanation": "Para dizer o que gostaríamos de fazer, usamos 'would like to' + verbo. Portanto, a resposta correta é 'I WOULD like to watch the new superhero movie.'"
+      },
+      {
+        "id": "tc3f15",
+        "topic": "Would",
+        "question": "A: Would you watch a horror movie alone at night? B: No, I _____! I'd be too scared.",
+        "options": [
+          "won't",
+          "don't",
+          "wouldn't",
+          "didn't"
+        ],
+        "correct": 2,
+        "explanation": "Quando a pergunta começa com 'Would', a resposta curta também usa 'would': 'Yes, I would' ou 'No, I wouldn't'. Portanto, a resposta correta é 'No, I WOULDN'T!'"
+      },
+      {
+        "id": "tc3f16",
+        "topic": "Would",
+        "question": "Would you like _____ to the movies with us on Friday?",
+        "options": [
+          "goes",
+          "to go",
+          "going",
+          "go"
+        ],
+        "correct": 1,
+        "explanation": "Depois de 'would like', o verbo vem com 'to': 'would like to go'. Portanto, a resposta correta é 'Would you like TO GO to the movies with us?'"
+      },
+      {
+        "id": "tc3f17",
+        "topic": "Me Too / Me Neither",
+        "question": "A: I love animated movies. B: Me _____. They're so much fun.",
+        "options": [
+          "neither",
+          "either",
+          "also",
+          "too"
+        ],
+        "correct": 3,
+        "explanation": "Para concordar com uma frase afirmativa, dizemos 'Me too' (eu também). 'Me neither' é para frases negativas. Portanto, a resposta correta é 'Me TOO.'"
+      },
+      {
+        "id": "tc3f18",
+        "topic": "Me Too / Me Neither",
+        "question": "A: I don't like horror movies. B: Me _____. They're too scary.",
+        "options": [
+          "so",
+          "too",
+          "also",
+          "neither"
+        ],
+        "correct": 3,
+        "explanation": "Para concordar com uma frase negativa, dizemos 'Me neither' (eu também não). 'Me too' é para frases afirmativas. Portanto, a resposta correta é 'Me NEITHER.'"
+      },
+      {
+        "id": "tc3f19",
+        "topic": "Me Too / Me Neither",
+        "question": "A: I wouldn't watch that movie again. B: _____ It was really boring.",
+        "options": [
+          "Me no.",
+          "Me neither.",
+          "Me also.",
+          "Me too."
+        ],
+        "correct": 1,
+        "explanation": "A frase de A é negativa ('wouldn't'), então concordamos com 'Me neither'. Portanto, a resposta correta é 'Me neither.'"
+      },
+      {
+        "id": "tc3f20",
+        "topic": "Me Too / Me Neither",
+        "question": "A: I would love to meet a famous actor. B: _____ That would be awesome!",
+        "options": [
+          "Me so.",
+          "Me neither.",
+          "Me not.",
+          "Me too."
+        ],
+        "correct": 3,
+        "explanation": "A frase de A é afirmativa e B também quer conhecer um ator famoso, então concordamos com 'Me too'. Portanto, a resposta correta é 'Me too.'"
+      },
+      {
+        "id": "tc3f21",
+        "topic": "Degrees of Opinion",
+        "question": "Which opinion about a movie is the MOST negative?",
+        "options": [
+          "It wasn't bad.",
+          "It was OK.",
+          "It was pretty good.",
+          "It was terrible."
+        ],
+        "correct": 3,
+        "explanation": "'Terrible' é o grau mais negativo. 'OK' é neutro, 'pretty good' é positivo e 'It wasn't bad' quer dizer que foi razoável. Portanto, a resposta correta é 'It was terrible.'"
+      },
+      {
+        "id": "tc3f22",
+        "topic": "Degrees of Opinion",
+        "question": "Which opinion about a movie is the MOST positive?",
+        "options": [
+          "It was pretty good.",
+          "It was not too bad.",
+          "It was kind of OK.",
+          "It was awesome!"
+        ],
+        "correct": 3,
+        "explanation": "'Awesome' é o grau mais positivo. 'Pretty good' é bom, 'not too bad' é razoável e 'kind of OK' é mais ou menos. Portanto, a resposta correta é 'It was awesome!'"
+      },
+      {
+        "id": "tc3f23",
+        "topic": "Movies",
+        "question": "A movie with funny situations that makes you laugh a lot is a _____.",
+        "options": [
+          "horror movie",
+          "comedy",
+          "war movie",
+          "documentary"
+        ],
+        "correct": 1,
+        "explanation": "Um filme que faz rir é uma comédia: 'comedy'. Portanto, a resposta correta é 'a COMEDY.'"
+      },
+      {
+        "id": "tc3f24",
+        "topic": "Movies",
+        "question": "My little brother loves _____, like Toy Story and Inside Out.",
+        "options": [
+          "documentaries",
+          "war movies",
+          "horror movies",
+          "animated movies"
+        ],
+        "correct": 3,
+        "explanation": "Toy Story e Divertida Mente são desenhos animados: 'animated movies'. Portanto, a resposta correta é 'My little brother loves ANIMATED MOVIES.'"
+      },
+      {
+        "id": "tc3f25",
+        "topic": "Prepositions + -ing",
+        "question": "My sister is interested _____ learning Japanese.",
+        "options": [
+          "in",
+          "of",
+          "on",
+          "at"
+        ],
+        "correct": 0,
+        "explanation": "A expressão é 'interested in' (interessado em). Depois da preposição, o verbo fica com -ing. Portanto, a resposta correta é 'My sister is interested IN learning Japanese.'"
+      },
+      {
+        "id": "tc3f26",
+        "topic": "Prepositions + -ing",
+        "question": "I'm tired _____ doing the same thing every day.",
+        "options": [
+          "on",
+          "at",
+          "of",
+          "in"
+        ],
+        "correct": 2,
+        "explanation": "Para dizer que estamos cansados de alguma coisa, usamos 'tired of' + verbo com -ing. Portanto, a resposta correta é 'I'm tired OF doing the same thing.'"
+      },
+      {
+        "id": "tc3f27",
+        "topic": "Prepositions + -ing",
+        "question": "Lucas is excited about _____ to the concert.",
+        "options": [
+          "go",
+          "going",
+          "goes",
+          "to go"
+        ],
+        "correct": 1,
+        "explanation": "Depois de uma preposição, como 'about', o verbo sempre fica com -ing. Portanto, a resposta correta é 'Lucas is excited about GOING to the concert.'"
+      },
+      {
+        "id": "tc3f28",
+        "topic": "Prepositions + -ing",
+        "question": "She's afraid of _____ in front of the class.",
+        "options": [
+          "speaks",
+          "speak",
+          "to speak",
+          "speaking"
+        ],
+        "correct": 3,
+        "explanation": "Depois da preposição 'of', o verbo fica com -ing. Portanto, a resposta correta é 'She's afraid of SPEAKING in front of the class.'"
+      },
+      {
+        "id": "tc3f29",
+        "topic": "Prepositions + -ing",
+        "question": "Thanks _____ helping me with my homework!",
+        "options": [
+          "for",
+          "of",
+          "to",
+          "at"
+        ],
+        "correct": 0,
+        "explanation": "Para agradecer por alguma coisa, usamos 'thanks for' + verbo com -ing. Portanto, a resposta correta é 'Thanks FOR helping me!'"
+      },
+      {
+        "id": "tc3f30",
+        "topic": "Prepositions + -ing",
+        "question": "He's very creative, so he's good at _____ comics.",
+        "options": [
+          "to draw",
+          "draws",
+          "drawing",
+          "draw"
+        ],
+        "correct": 2,
+        "explanation": "Depois de 'good at', o verbo fica com -ing, porque 'at' é uma preposição. Portanto, a resposta correta é 'he's good at DRAWING comics.'"
+      },
+      {
+        "id": "tc3f31",
+        "topic": "Prepositions + -ing",
+        "question": "Choose the correct sentence:",
+        "options": [
+          "I'm thinking in joining the drama club.",
+          "I'm thinking about to join the drama club.",
+          "I'm thinking about joining the drama club.",
+          "I'm thinking about join the drama club."
+        ],
+        "correct": 2,
+        "explanation": "Usamos 'think about' + verbo com -ing. Com a preposição 'about', o verbo não fica na forma básica nem com 'to'. Portanto, a resposta correta é 'I'm thinking ABOUT JOINING the drama club.'"
+      },
+      {
+        "id": "tc3f32",
+        "topic": "Personality Traits",
+        "question": "Maria always shares her snacks with her friends. She's very _____.",
+        "options": [
+          "lazy",
+          "shy",
+          "generous",
+          "rude"
+        ],
+        "correct": 2,
+        "explanation": "Quem divide o que tem com os amigos é generoso: 'generous'. Portanto, a resposta correta é 'She's very GENEROUS.'"
+      },
+      {
+        "id": "tc3f33",
+        "topic": "Personality Traits",
+        "question": "Gabriel doesn't like to talk to new people. He's a little _____.",
+        "options": [
+          "honest",
+          "outgoing",
+          "generous",
+          "shy"
+        ],
+        "correct": 3,
+        "explanation": "Quem não gosta de conversar com pessoas novas é tímido: 'shy'. 'Outgoing' é o contrário, extrovertido. Portanto, a resposta correta é 'He's a little SHY.'"
+      },
+      {
+        "id": "tc3f34",
+        "topic": "Personality Traits",
+        "question": "My friend talks to everybody and loves parties. She's very _____.",
+        "options": [
+          "shy",
+          "quiet",
+          "outgoing",
+          "lazy"
+        ],
+        "correct": 2,
+        "explanation": "Quem fala com todo mundo e adora festas é extrovertido: 'outgoing'. Portanto, a resposta correta é 'She's very OUTGOING.'"
+      },
+      {
+        "id": "tc3f35",
+        "topic": "Personality Traits",
+        "question": "He never gets angry when he has to wait. He's very _____.",
+        "options": [
+          "patient",
+          "bossy",
+          "impatient",
+          "rude"
+        ],
+        "correct": 0,
+        "explanation": "Quem espera sem ficar bravo é paciente: 'patient'. 'Impatient' é o contrário. Portanto, a resposta correta é 'He's very PATIENT.'"
+      },
+      {
+        "id": "tc3f36",
+        "topic": "Personality Traits",
+        "question": "She always tells the truth. She's _____.",
+        "options": [
+          "selfish",
+          "honest",
+          "lazy",
+          "bossy"
+        ],
+        "correct": 1,
+        "explanation": "Quem sempre fala a verdade é honesto: 'honest'. Portanto, a resposta correta é 'She's HONEST.'"
+      },
+      {
+        "id": "tc3f37",
+        "topic": "Had Better",
+        "question": "It's going to rain. You _____ take an umbrella.",
+        "options": [
+          "had better to",
+          "had better",
+          "better to",
+          "have better"
+        ],
+        "correct": 1,
+        "explanation": "Para dar um conselho forte, usamos 'had better' + verbo na forma básica, sem 'to'. A forma é sempre 'had', nunca 'have'. Portanto, a resposta correta é 'You HAD BETTER take an umbrella.'"
+      },
+      {
+        "id": "tc3f38",
+        "topic": "Had Better",
+        "question": "You'd better _____ the lights when you leave the room.",
+        "options": [
+          "turning off",
+          "turned off",
+          "turn off",
+          "to turn off"
+        ],
+        "correct": 2,
+        "explanation": "'You'd better' é a forma curta de 'you had better', e o verbo depois dele fica na forma básica. Portanto, a resposta correta é 'You'd better TURN OFF the lights.'"
+      },
+      {
+        "id": "tc3f39",
+        "topic": "Had Better",
+        "question": "We'd better _____ plastic bags. They're bad for the ocean.",
+        "options": [
+          "not use",
+          "don't use",
+          "not to use",
+          "no use"
+        ],
+        "correct": 0,
+        "explanation": "Na negativa, colocamos 'not' depois de 'had better': 'had better not' + verbo na forma básica. Portanto, a resposta correta é 'We'd better NOT USE plastic bags.'"
+      },
+      {
+        "id": "tc3f40",
+        "topic": "Had Better",
+        "question": "Choose the correct sentence:",
+        "options": [
+          "You'd better save water.",
+          "You'd better to save water.",
+          "You'd better saving water.",
+          "You'd better saves water."
+        ],
+        "correct": 0,
+        "explanation": "Depois de 'had better' ('d better), o verbo fica na forma básica: sem 'to', sem -ing e sem -s. Portanto, a resposta correta é 'You'd better SAVE water.'"
+      },
+      {
+        "id": "tc3f41",
+        "topic": "As + Adjective + As",
+        "question": "Recycling paper is as important _____ recycling plastic.",
+        "options": [
+          "that",
+          "than",
+          "as",
+          "so"
+        ],
+        "correct": 2,
+        "explanation": "Para dizer que duas coisas são iguais em alguma característica, usamos 'as + adjetivo + as'. Portanto, a resposta correta é 'as important AS recycling plastic.'"
+      },
+      {
+        "id": "tc3f42",
+        "topic": "As + Adjective + As",
+        "question": "This river is as _____ as the ocean near my city. There's trash everywhere.",
+        "options": [
+          "more dirty",
+          "dirty",
+          "dirtiest",
+          "dirtier"
+        ],
+        "correct": 1,
+        "explanation": "Entre os dois 'as', o adjetivo fica na forma normal, sem -er e sem 'more'. Portanto, a resposta correta é 'This river is as DIRTY as the ocean.'"
+      },
+      {
+        "id": "tc3f43",
+        "topic": "As + Adjective + As",
+        "question": "'My bike is as fast as your scooter.' This means:",
+        "options": [
+          "Your scooter is faster.",
+          "They have the same speed.",
+          "My bike is very slow.",
+          "My bike is faster."
+        ],
+        "correct": 1,
+        "explanation": "'As fast as' compara duas coisas que são iguais: a bicicleta e o patinete têm a mesma velocidade. Portanto, a resposta correta é 'They have the same speed.'"
+      },
+      {
+        "id": "tc3f44",
+        "topic": "Instead Of",
+        "question": "Let's walk to school instead of _____ the car.",
+        "options": [
+          "take",
+          "takes",
+          "to take",
+          "taking"
+        ],
+        "correct": 3,
+        "explanation": "'Instead of' quer dizer 'em vez de'. Como 'of' é uma preposição, o verbo depois dele fica com -ing. Portanto, a resposta correta é 'instead of TAKING the car.'"
+      },
+      {
+        "id": "tc3f45",
+        "topic": "Instead Of",
+        "question": "Use a reusable bottle _____ buying plastic bottles.",
+        "options": [
+          "instead",
+          "in place",
+          "instead to",
+          "instead of"
+        ],
+        "correct": 3,
+        "explanation": "Para dizer 'em vez de' antes de um verbo ou substantivo, usamos 'instead of', sempre com o 'of'. Portanto, a resposta correta é 'Use a reusable bottle INSTEAD OF buying plastic bottles.'"
+      },
+      {
+        "id": "tc3f46",
+        "topic": "Instead Of",
+        "question": "I drink water instead _____ soda.",
+        "options": [
+          "of",
+          "for",
+          "from",
+          "to"
+        ],
+        "correct": 0,
+        "explanation": "A expressão é sempre 'instead of' (em vez de). Portanto, a resposta correta é 'I drink water instead OF soda.'"
+      },
+      {
+        "id": "tc3f47",
+        "topic": "Environment Protection",
+        "question": "Put the cans in the _____ bin, so they can become new products.",
+        "options": [
+          "recycling",
+          "toy",
+          "laundry",
+          "trash"
+        ],
+        "correct": 0,
+        "explanation": "Latas que viram produtos novos vão para a reciclagem: 'recycling bin'. No 'trash bin' elas iriam para o lixo comum. Portanto, a resposta correta é 'Put the cans in the RECYCLING bin.'"
+      },
+      {
+        "id": "tc3f48",
+        "topic": "Environment Protection",
+        "question": "Turn off the tap when you brush your teeth. It helps to _____ water.",
+        "options": [
+          "save",
+          "spend",
+          "lose",
+          "waste"
+        ],
+        "correct": 0,
+        "explanation": "Fechar a torneira ajuda a economizar água: 'save water'. 'Waste' é desperdiçar, o contrário. Portanto, a resposta correta é 'It helps to SAVE water.'"
+      },
+      {
+        "id": "tc3f49",
+        "topic": "More + Adjective + Than",
+        "question": "My new apartment is _____ than my old house.",
+        "options": [
+          "more comfortabler",
+          "most comfortable",
+          "comfortabler",
+          "more comfortable"
+        ],
+        "correct": 3,
+        "explanation": "Com adjetivos longos, como 'comfortable', a comparação é feita com 'more + adjetivo + than'. Portanto, a resposta correta é 'My new apartment is MORE COMFORTABLE than my old house.'"
+      },
+      {
+        "id": "tc3f50",
+        "topic": "More + Adjective + Than",
+        "question": "Living in the city is more exciting _____ living on a farm.",
+        "options": [
+          "as",
+          "than",
+          "then",
+          "that"
+        ],
+        "correct": 1,
+        "explanation": "Na comparação, depois de 'more + adjetivo' vem sempre 'than' (do que). Portanto, a resposta correta é 'more exciting THAN living on a farm.'"
+      },
+      {
+        "id": "tc3f51",
+        "topic": "More + Adjective + Than",
+        "question": "Choose the correct sentence:",
+        "options": [
+          "This house is expensiver than that one.",
+          "This house is most expensive than that one.",
+          "This house is more expensive than that one.",
+          "This house is more expensive that that one."
+        ],
+        "correct": 2,
+        "explanation": "'Expensive' é um adjetivo longo, então usamos 'more expensive than'. Não acrescentamos -er, e a palavra depois é 'than', não 'that'. Portanto, a resposta correta é 'This house is MORE EXPENSIVE THAN that one.'"
+      },
+      {
+        "id": "tc3f52",
+        "topic": "More + Adjective + Than",
+        "question": "Our new neighborhood is _____ than the old one. It has parks and nice cafés.",
+        "options": [
+          "beautifuller",
+          "more beautiful",
+          "more beautifuler",
+          "most beautiful"
+        ],
+        "correct": 1,
+        "explanation": "'Beautiful' é um adjetivo longo, então a comparação é 'more beautiful than'. Portanto, a resposta correta é 'Our new neighborhood is MORE BEAUTIFUL than the old one.'"
+      },
+      {
+        "id": "tc3f53",
+        "topic": "Too + Adjective",
+        "question": "I can't sleep. My bedroom is _____ noisy.",
+        "options": [
+          "too",
+          "two",
+          "much",
+          "to"
+        ],
+        "correct": 0,
+        "explanation": "Usamos 'too' + adjetivo para dizer que algo passa do limite e causa um problema: aqui, a pessoa não consegue dormir. 'To' e 'two' têm o mesmo som, mas outro sentido. Portanto, a resposta correta é 'My bedroom is TOO noisy.'"
+      },
+      {
+        "id": "tc3f54",
+        "topic": "Too + Adjective",
+        "question": "This apartment is too _____ for our family. We need four bedrooms, and it only has one.",
+        "options": [
+          "cheap",
+          "big",
+          "small",
+          "large"
+        ],
+        "correct": 2,
+        "explanation": "A família precisa de quatro quartos e o apartamento tem um só, então ele é pequeno demais. Portanto, a resposta correta é 'This apartment is too SMALL for our family.'"
+      },
+      {
+        "id": "tc3f55",
+        "topic": "Too + Adjective",
+        "question": "We can't buy that house. It's _____.",
+        "options": [
+          "too much expensive",
+          "too expensive",
+          "to expensive",
+          "expensive too"
+        ],
+        "correct": 1,
+        "explanation": "A ordem é 'too' + adjetivo, sem 'much' no meio. Aqui o preço alto impede a compra. Portanto, a resposta correta é 'It's TOO EXPENSIVE.'"
+      },
+      {
+        "id": "tc3f56",
+        "topic": "Too + Adjective",
+        "question": "The kitchen is too small. We _____ cook there together.",
+        "options": [
+          "can't",
+          "can",
+          "could",
+          "should"
+        ],
+        "correct": 0,
+        "explanation": "'Too small' mostra que o tamanho é um problema e impede a ação. Por isso a frase seguinte é negativa. Portanto, a resposta correta é 'We CAN'T cook there together.'"
+      },
+      {
+        "id": "tc3f57",
+        "topic": "Would / Wouldn't – Reasons",
+        "question": "A: Would you live on a farm? B: No, I _____. It's too quiet for me.",
+        "options": [
+          "didn't",
+          "won't",
+          "don't",
+          "wouldn't"
+        ],
+        "correct": 3,
+        "explanation": "Pergunta com 'Would' tem resposta curta com 'would': 'No, I wouldn't'. Depois vem o motivo. Portanto, a resposta correta é 'No, I WOULDN'T.'"
+      },
+      {
+        "id": "tc3f58",
+        "topic": "Would / Wouldn't – Reasons",
+        "question": "I would _____ in a big apartment because I love city life.",
+        "options": [
+          "lives",
+          "to live",
+          "live",
+          "living"
+        ],
+        "correct": 2,
+        "explanation": "Depois de 'would', o verbo fica na forma básica: sem 'to', sem -ing e sem -s. Portanto, a resposta correta é 'I would LIVE in a big apartment.'"
+      },
+      {
+        "id": "tc3f59",
+        "topic": "Homes & Changes",
+        "question": "Last year, my family _____ to a new apartment in another city.",
+        "options": [
+          "moved",
+          "transported",
+          "changed of",
+          "removed"
+        ],
+        "correct": 0,
+        "explanation": "Para dizer que mudamos de casa, usamos o verbo 'move'. 'Changed of' é tradução literal de 'mudou de'. Portanto, a resposta correta é 'my family MOVED to a new apartment.'"
+      },
+      {
+        "id": "tc3f60",
+        "topic": "Homes & Changes",
+        "question": "The house has a small _____ with grass and trees where we play.",
+        "options": [
+          "attic",
+          "basement",
+          "garage",
+          "yard"
+        ],
+        "correct": 3,
+        "explanation": "A área com grama e árvores em volta da casa é o quintal: 'yard'. 'Garage' é garagem, 'basement' é porão e 'attic' é sótão. Portanto, a resposta correta é 'a small YARD with grass and trees.'"
+      }
+    ]
+  }
+}
