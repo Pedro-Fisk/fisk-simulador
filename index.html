@@ -954,6 +954,9 @@
        casa do aluno chega pelo fragmento da URL — o mesmo `&casa=` que veste a
        faixa do topo. Sem casa, nada muda nesta tela. -->
   <script src="https://portalfisk.com.br/assets/mana.js"></script>
+  <!-- A FILA DO QUE O SERVIDOR NÃO GRAVOU (28/12/2026): guarda o resultado no aparelho antes de enviar e reenvia sozinha.
+       Também mora no portal, para a regra ser uma só. -->
+  <script src="https://portalfisk.com.br/assets/fila-atividades.js"></script>
   <!-- o avatar 3D do aluno comemora ao terminar (26/10/2026): o módulo mora no portal, como a mana -->
   <script src="https://portalfisk.com.br/assets/avatar-festa.js?v=2026-10-26d"></script>
 </head>
@@ -2840,6 +2843,18 @@ function submitQuiz() {
 }
 
 /* ── Envio do resultado à nuvem (histórico do aluno + painel do professor) ── */
+if (window.FiskFila) FiskFila.liga({ endpoint: CLOUD.endpoint, appKey: CLOUD.appKey });
+function avisoNaoGravou(res) {
+  const lang = idiomaUI();
+  const txt = window.FiskFila ? FiskFila.aviso(res || { ok: false }, lang)
+    : (lang === 'es' ? '⚠️ Tu resultado no se registró. Revisa la conexión y haz el simulacro de nuevo.' : '⚠️ Your result was not recorded. Check your connection and take the practice again.');
+  const t = document.createElement('div');
+  t.setAttribute('role', 'status');
+  t.style.cssText = 'position:fixed;left:50%;bottom:24px;transform:translateX(-50%);max-width:min(92vw,460px);background:#1f2937;color:#fff;padding:12px 18px;border-radius:12px;font-weight:600;line-height:1.4;z-index:99999;box-shadow:0 6px 24px rgba(0,0,0,.3)';
+  t.textContent = txt;
+  document.body.appendChild(t);
+  setTimeout(function () { t.remove(); }, 9000);
+}
 function sendResultToCloud(score) {
   if (PROF_MODE) return; // demonstração do professor não entra nos dados
   try {
@@ -2861,19 +2876,24 @@ function sendResultToCloud(score) {
         if (q.id == null || escolhido == null) return;
         respostas[q.id] = q._origs ? q._origs[escolhido] : escolhido;
       });
-      fetch(CLOUD.endpoint, {
-        method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-        body: JSON.stringify({ action: 'alunoAtividade', key: CLOUD.appKey, raf: PORTAL_RAF,
-                               activityId: CLOUD.tool + ':' + rotulo, respostas: respostas,
-                               test: state.exam || 'custom', book: info.name || '',
-                               /* a lição que abriu esta tentativa (veio do planner ou
-                                  do vídeo): o servidor grava a evidência da lição
-                                  para o Planner Digital (fase 1, 12/09/2026) */
-                               licao: PORTAL_LICAO })
-      }).then(function (r) { return r.json(); }).then(function (res) {
-        if (res && res.ok && window.FiskAvatarFesta) { try { window.FiskAvatarFesta.viva({ selo: '📝', pequena: true }); } catch (e) {} }
-        if (res && res.fd && res.fd.credito > 0) fdToast(res.fd.credito);
-      }).catch(function () {});
+      const activityId = CLOUD.tool + ':' + rotulo;
+      const corpo = { action: 'alunoAtividade', activityId: activityId, respostas: respostas,
+                      test: state.exam || 'custom', book: info.name || '',
+                      /* a lição que abriu esta tentativa (veio do planner ou
+                         do vídeo): o servidor grava a evidência da lição
+                         para o Planner Digital (fase 1, 12/09/2026) */
+                      licao: PORTAL_LICAO };
+      /* A tela já mostrou a nota; se o servidor não gravou, o aluno precisa saber (28/12/2026: antes o "ocupado" e a
+         queda da rede sumiam calados). Com a fila do portal o envio fica guardado; sem ela (portal fora do ar), só avisa. */
+      const envio = window.FiskFila ? FiskFila.envia({ raf: PORTAL_RAF, activityId: activityId, corpo: corpo })
+        : fetch(CLOUD.endpoint, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                                  body: JSON.stringify(Object.assign({ key: CLOUD.appKey, raf: PORTAL_RAF }, corpo)) })
+            .then(function (r) { return r.json(); }).catch(function () { return { ok: false }; });
+      envio.then(function (res) {
+        if (!res || !res.ok) { avisoNaoGravou(res); return; }
+        if (window.FiskAvatarFesta) { try { window.FiskAvatarFesta.viva({ selo: '📝', pequena: true }); } catch (e) {} }
+        if (res.fd && res.fd.credito > 0) fdToast(res.fd.credito);
+      });
       return;
     }
 
